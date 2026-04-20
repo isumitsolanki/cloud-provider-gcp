@@ -91,6 +91,10 @@ corresponds to the CCM patch version.
 
 **_NOTE:_**  Only members in the OWNERS file have the permission to push a tag.
 
+### GitHub Release
+
+Pushing a version tag triggers the [GitHub Release workflow](https://github.com/kubernetes/cloud-provider-gcp/blob/master/.github/workflows/github-release.yml), which creates a [release](https://github.com/kubernetes/cloud-provider-gcp/releases) for that tag. The release includes automatically generated notes (from merged pull requests) and a source tarball (`cloud-provider-gcp-vX.Y.Z-src.tar.gz`) with a `SHA256SUMS` file. Tags remain the canonical semver reference for Go modules and container image tags.
+
 ## Publish OSS Images
 [Postsubmit](https://github.com/kubernetes/test-infra/blob/a96c5d60b64b09b5b5f7817745477d0af3122aa1/config/jobs/image-pushing/k8s-staging-cloud-provider-gcp.yaml#L62-L91) job automatically pushes OSS images  via [cloud build](https://github.com/kubernetes/cloud-provider-gcp/blob/master/cloudbuild.yaml).
 Verify job excecutions in [testgrid](https://testgrid.k8s.io/provider-gcp-postsubmits#post-cloud-provider-gcp-push-images). See example [execution](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/post-cloud-provider-gcp-push-images/1894307075022917632). Image is uploaded to staging bucket [gcr.io/k8s-staging-cloud-provider-gcp](https://console.cloud.google.com/gcr/images/k8s-staging-cloud-provider-gcp/GLOBAL/cloud-controller-manager). Make sure the latest image with the correponsing tag `vK8S_MINOR.K8S_PATCH.CCM_PATCH`

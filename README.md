@@ -4,7 +4,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/kubernetes/cloud-provider-gcp.svg)](https://github.com/kubernetes/cloud-provider-gcp/stargazers)
 [![Contributions](https://img.shields.io/badge/contributions-welcome-orange.svg)](https://github.com/kubernetes/cloud-provider-gcp/blob/master/CONTRIBUTING.md)
 [![License](https://img.shields.io/github/license/kubernetes/cloud-provider-gcp)](https://github.com/kubernetes/cloud-provider-gcp/blob/master/LICENSE)
-[![Release tag](https://img.shields.io/github/v/tag/kubernetes/cloud-provider-gcp)](https://github.com/kubernetes/cloud-provider-gcp/tags)
+[![Latest release](https://img.shields.io/github/v/release/kubernetes/cloud-provider-gcp)](https://github.com/kubernetes/cloud-provider-gcp/releases/latest)
 
 ## Introduction
 
